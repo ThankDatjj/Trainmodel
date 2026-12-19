@@ -1,0 +1,10 @@
+ultralytics>=8.3.0
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+rembg>=2.0.50
+opencv-python>=4.8.0
+onnx>=1.15.0
+onnxruntime>=1.17.0
+pillow>=10.0.0
+numpy>=1.24.0

@@ -1,0 +1,56 @@
+# Python bytecode and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Test and type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editor and operating-system files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Training and inference outputs
+runs/
+wandb/
+*.onnx.data
+
+# Dataset images (keep label files and dataset directory structure)
+/train/**/*.png
+/train/**/*.txt
+/test/**/*.png
+/test/**/*.txt
+/train_GT/**/*.png
+/train_GT/**/*.txt
+/test_GT/**/*.png
+/test_GT/**/*.txt
+/train_label/**/*.png
+/train_label/**/*.txt
+/test_label/**/*.png
+/test_label/**/*.txt
